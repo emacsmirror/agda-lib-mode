@@ -1,3 +1,5 @@
+(defconst agda-lib-version "0.1.0")
+
 (defvar agda-lib-font-lock-keywords
   '(("\\(^\\| \\)-- .*" . font-lock-comment-face)
     ("^\\([^ ]+:\\)" (1 font-lock-keyword-face))))
