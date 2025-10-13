@@ -4,6 +4,7 @@
 ;; Version: 0.1.1
 ;; Keywords: text
 ;; URL: https://codeberg.org/heraplem/agda-lib-mode
+;; Package-Requires: ((emacs "24.3"))
 
 ;; This file is not part of GNU Emacs.
 
